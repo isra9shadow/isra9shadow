@@ -1,6 +1,6 @@
 # Israel Molina Pulpón
 
-**Desarrollador Backend Senior** · PHP 8 · Symfony · Laravel · Java · Spring Boot
+**Desarrollador Backend** · PHP 8 · Symfony · Laravel · Java · Spring Boot
 
 Desarrollador backend con más de 4 años en PHP (Symfony, Laravel) y Java (Spring Boot), y más de 10 en tecnología con base en sistemas y redes. Trabajo en APIs REST, integraciones de APIs de terceros, modelos de datos y rendimiento, con tests, análisis estático y decisiones documentadas en ADR.
 
