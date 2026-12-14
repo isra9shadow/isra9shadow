@@ -27,6 +27,6 @@ Los repositorios son privados porque son aplicaciones para terceros o de uso per
 
 Cómo funciona la plataforma y qué límites tiene: [caso técnico](./plataforma-devops.md).
 
-Programo con asistentes de IA a diario. El diseño, los tests y la revisión son responsabilidad mía.
+Programo con asistentes de IA a diario. Defino qué hay que hacer, reviso lo crítico y lo compruebo con tests.
 
 [LinkedIn](https://www.linkedin.com/in/israelmp92/)
