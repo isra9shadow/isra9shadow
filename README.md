@@ -1,25 +1,32 @@
 # Israel Molina Pulpón
 
-**Desarrollador Backend** · PHP 8 · Symfony · Laravel · Java · Spring Boot
+**Desarrollador Full Stack (foco backend)** · PHP · Symfony · Laravel · Java · Spring Boot · React · TypeScript
 
-Desarrollador backend con más de 4 años en PHP (Symfony, Laravel) y Java (Spring Boot), y más de 10 en tecnología con base en sistemas y redes. Trabajo en APIs REST, integraciones de APIs de terceros, modelos de datos y rendimiento, con tests, análisis estático y decisiones documentadas en ADR.
+Más de 4 años desarrollando APIs REST, integraciones con servicios de terceros y aplicaciones web. Vengo de sistemas y redes, así que también me ocupo de que lo que desarrollo se despliegue, se vigile y se pueda recuperar.
 
 ## Stack
 
-- **Backend:** PHP 8, Symfony, Laravel, Java 17, Spring Boot, Doctrine ORM, API Platform
-- **Arquitectura:** API REST, OpenAPI, arquitectura hexagonal, DDD, monolito modular
-- **Datos:** MySQL, MariaDB, PostgreSQL, Redis
-- **Calidad:** PHPUnit, JUnit 5, Mockito, PHPStan (nivel 10), Deptrac, pruebas de carga con k6
-- **DevOps y cloud:** Docker, Bitbucket Pipelines, Jenkins, GitHub Actions, Linux, AWS, Google Cloud
-- **IA aplicada:** desarrollo con agentes (Claude Code), servidores MCP, pgvector
+- **Backend:** PHP 8, Symfony, Laravel, Java 17, Spring Boot, Doctrine ORM, API REST, OpenAPI
+- **Frontend:** React, TypeScript, Tailwind CSS, Twig, Blade
+- **Datos:** MySQL, MariaDB; PostgreSQL y Redis en proyectos propios
+- **Calidad:** PHPUnit, JUnit 5, Vitest, PHPStan, Deptrac, SonarQube, k6
+- **Despliegue:** Docker, Jenkins, Bitbucket Pipelines, Linux
 
-## Proyectos
+## Proyectos propios
 
-Mi trabajo profesional y mis proyectos actuales están en repositorios privados, porque contienen código de clientes o datos personales. Algunos de los propios:
+Los repositorios son privados porque son aplicaciones para terceros o de uso personal. Esto es lo que hay dentro:
 
-- Plataforma para desarrollar con agentes de IA: políticas, revisión antes de commit y telemetría de coste (PowerShell, 29 ADR).
-- Servicio en Go con PostgreSQL 17, pgvector y servidor MCP.
-- TPV y ERP para hostelería en TypeScript que funciona sin conexión, con facturación VeriFactu.
-- Infraestructura propia con unos 40 servicios en Docker y despliegue continuo con Jenkins.
+| Proyecto | Qué resuelve | Tecnologías |
+|---|---|---|
+| **Plataforma DevOps propia** | Prueba, despliega y respalda mis aplicaciones. Nada sale sin pasar los controles de calidad | Docker Compose, Jenkins, SonarQube, Traefik, restic |
+| **Plataforma inmobiliaria** | Web pública, panel por roles, portal de cliente y firma electrónica | Symfony 7, MySQL 8, Redis, Twig |
+| **Motor de finanzas personales** | Previsión a 12 meses, deudas e importación de extractos sin duplicados | Symfony 7.4, Messenger, API REST con JWT |
+| **Gestión de eventos musicales** | Asigna músicos a eventos sin solapes; transporte y pagos | Laravel 13, Livewire, MySQL 8 |
+| **Tienda de impresión 3D** | Tienda, costes, inventario y producción | Laravel, Pest, Playwright |
+| **TPV para hostelería** (en desarrollo) | Sigue vendiendo sin conexión y sincroniza después | TypeScript, Fastify, Preact, Tauri |
+
+Cómo funciona la plataforma y qué límites tiene: [caso técnico](./plataforma-devops.md).
+
+Programo con asistentes de IA a diario. El diseño, los tests y la revisión son responsabilidad mía.
 
 [LinkedIn](https://www.linkedin.com/in/israelmp92/)
