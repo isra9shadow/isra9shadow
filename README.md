@@ -2,7 +2,7 @@
 
 **Desarrollador Full Stack (foco backend)** · PHP · Symfony · Laravel · Java · Spring Boot · React · TypeScript
 
-Más de 4 años desarrollando APIs REST, integraciones con servicios de terceros y aplicaciones web. Vengo de sistemas y redes, así que también me ocupo de que lo que desarrollo se despliegue, se vigile y se pueda recuperar.
+Programo en PHP en el trabajo desde 2021 y a jornada completa desde 2022: APIs REST, integraciones con servicios de terceros y aplicaciones web. Vengo de sistemas y redes, así que también me ocupo de que lo que desarrollo se despliegue, se vigile y se pueda recuperar.
 
 ## Stack
 
