@@ -1,6 +1,6 @@
 # Cómo pruebo, despliego y respaldo mis proyectos
 
-Por afición, mantengo varias aplicaciones mías en un servidor propio. Esto es lo que hay montado, por qué y qué le falta.
+Por afición mantengo varias aplicaciones mías en un servidor propio. Aquí cuento qué he montado, por qué y qué le falta.
 
 ## El recorrido de un cambio
 
@@ -17,12 +17,12 @@ Cinco proyectos PHP siguen este recorrido. El orden exacto cambia entre ellos: e
 ## Datos
 
 - **MySQL 8.4** para las aplicaciones web.
-- **PostgreSQL 17 con pgvector** para servicios y búsqueda, con una base de datos y un usuario por aplicación: un fallo en una no da acceso a las demás.
+- **PostgreSQL 17 con pgvector** para servicios y búsqueda, con una base de datos y un usuario por aplicación. Así, un fallo en una no da acceso a las demás.
 - **Redis** en las aplicaciones que lo necesitan.
 
 ## Copias
 
-- Volcado diario de las bases de datos. Se valida el contenido, no el tamaño: un fichero que existe puede estar a medias.
+- Volcado diario de las bases de datos. Valido el contenido, porque un fichero que existe puede estar a medias.
 - Copia diaria con restic, con retención de 7 días, 4 semanas y 6 meses.
 - Segunda copia en otro equipo que solo admite añadir. Desde el servidor no se puede borrar.
 - Restauración probada el 29 de octubre de 2026 en contenedores vacíos.
@@ -37,6 +37,6 @@ Cinco proyectos PHP siguen este recorrido. El orden exacto cambia entre ellos: e
 
 ## Límites conocidos
 
-- La segunda copia está en el mismo emplazamiento: falta una copia externa.
+- La segunda copia está en el mismo sitio que el servidor. Me falta una copia externa.
 - Es un único servidor, sin alta disponibilidad.
 - La vuelta automática está en tres proyectos, no en todos.
