@@ -2,7 +2,7 @@
 
 **Desarrollador Full Stack (foco backend)** · PHP · Symfony · Laravel · Java · Spring Boot · React · TypeScript
 
-Programo en PHP en el trabajo desde 2021 y a jornada completa desde 2022: APIs REST, integraciones con servicios de terceros y aplicaciones web. Vengo de sistemas y redes, así que también me ocupo de que lo que desarrollo se despliegue, se vigile y se pueda recuperar.
+Programo en PHP en el trabajo desde 2021 y a jornada completa desde 2022. Hago APIs REST, integraciones con servicios de terceros y aplicaciones web, con Symfony, Laravel y Spring Boot. Empecé en sistemas y redes, así que también me encargo de desplegar lo que hago y de poder recuperarlo si algo falla.
 
 ## Stack
 
@@ -14,18 +14,18 @@ Programo en PHP en el trabajo desde 2021 y a jornada completa desde 2022: APIs R
 
 ## Proyectos propios
 
-Los repositorios son privados porque son aplicaciones para terceros o de uso personal. Esto es lo que hay dentro:
+Los repositorios son privados porque son aplicaciones para terceros o de uso personal, así que cuento aquí qué hace cada una.
 
 | Proyecto | Qué resuelve | Tecnologías |
 |---|---|---|
-| **Plataforma DevOps propia** | Prueba, despliega y respalda mis aplicaciones, con controles de calidad que pueden parar el despliegue | Docker Compose, Jenkins, SonarQube, Traefik, restic |
+| **Plataforma DevOps propia** | Prueba, despliega y guarda copias de mis aplicaciones. Si un control de calidad falla, no se despliega | Docker Compose, Jenkins, SonarQube, Traefik, restic |
 | **Plataforma inmobiliaria** | Web pública, panel por roles, portal de cliente y firma electrónica | Symfony 7, MySQL 8, Redis, Twig |
 | **Motor de finanzas personales** | Previsión a 12 meses, deudas e importación de extractos sin duplicados | Symfony 7.4, Messenger, API REST con JWT |
 | **Gestión de eventos musicales** | Asigna músicos a eventos sin solapes; transporte y pagos | Laravel 13, Livewire, MySQL 8 |
 | **Tienda de impresión 3D** | Tienda, costes, inventario y producción | Laravel, Pest, Playwright |
 | **TPV para hostelería** (en desarrollo) | Sigue vendiendo sin conexión y sincroniza después | TypeScript, Fastify, Preact, Tauri |
 
-Cómo funciona la plataforma y qué límites tiene: [caso técnico](./plataforma-devops.md).
+En [este caso técnico](./plataforma-devops.md) explico cómo funciona la plataforma y qué le falta.
 
 Programo con asistentes de IA a diario. Defino qué hay que hacer, reviso lo crítico y lo compruebo con tests.
 
