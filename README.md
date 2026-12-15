@@ -2,7 +2,9 @@
 
 **Desarrollador Full Stack (foco backend)** · PHP · Symfony · Laravel · Java · Spring Boot · React · TypeScript
 
-Programo en PHP en el trabajo desde 2021 y a jornada completa desde 2022. Hago APIs REST, integraciones con servicios de terceros y aplicaciones web, con Symfony, Laravel y Spring Boot. Empecé en sistemas y redes, así que también me encargo de desplegar lo que hago y de poder recuperarlo si algo falla.
+Soy desarrollador full stack con más peso en backend. Trabajo con PHP (Symfony y Laravel), Java (Spring Boot), React y TypeScript. Me dedico al desarrollo a jornada completa desde 2022.
+
+Empecé en soporte y sistemas, tratando a diario con quien usaba las herramientas. Allí vi que un programa puede hacer todo lo que se pidió y aun así estorbar. Por eso, antes de programar, pregunto quién lo va a usar y cómo trabaja. Prefiero entregar pronto algo que funcione y mejorarlo después. Si veo una mejora, la propongo. Me gusta trabajar en equipo: si un compañero se atasca, lo miramos juntos.
 
 ## Stack
 
