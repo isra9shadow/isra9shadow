@@ -29,6 +29,6 @@ Los repositorios son privados porque son aplicaciones para terceros o de uso per
 
 En [este caso técnico](./plataforma-devops.md) explico cómo funciona la plataforma y qué le falta.
 
-Programo con asistentes de IA a diario. Defino qué hay que hacer, reviso lo crítico y lo compruebo con tests.
+Uso Claude Code a diario como herramienta, con un entorno propio: instrucciones para cada tecnología, revisión antes de cada commit y bloqueo de secretos. La solución la decido yo, reviso lo crítico y lo compruebo con tests.
 
 [LinkedIn](https://www.linkedin.com/in/israelmp92/)
